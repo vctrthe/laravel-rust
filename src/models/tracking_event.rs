@@ -1,7 +1,7 @@
 use laravel::model::{BelongsTo, model};
 use laravel::time::Timestamp;
 
-use crate::model::Parcel;
+use crate::models::Parcel;
 
 #[model]
 pub struct TrackingEvent {
